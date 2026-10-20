@@ -5,7 +5,7 @@ Regionator is free and unlocked from the start.
 ## Your first dismantle
 
 1. Equip the tool: build menu > **Special** > **Selection** > **Regionator**, put it on a hotbar
-   slot, or press `K` (`L3 + LB` on a controller; the equip key also puts it away).
+   slot, or press `J` (`L3 + LB` on a controller; the equip key also puts it away).
 2. Press the game's build-mode key and pick **Dismantle** (the mode is remembered for next time).
 3. Click once to set the first corner of the box. Aimed at a building, the box turns to match
    it (**Snap rotation to highlighted building**, on by default).
@@ -15,7 +15,7 @@ Regionator is free and unlocked from the start.
 6. The selection is handed to the game's own dismantle tool. Fire to dismantle; until you fire,
    secondary fire cancels.
 
-> [demo placeholder, about 15 seconds: steps 2 to 6 over a factory row]
+<img alt="Choosing a tool from the wheel, drawing a box over a factory row and dismantling it" src="https://raw.githubusercontent.com/RegionatorMod/RegionatorWiki/main/images/pages/quick_start.webp" width="800" loading="lazy">
 
 Right-click (secondary fire) steps back one stage at any point before the confirm.
 
@@ -26,7 +26,7 @@ Right-click (secondary fire) steps back one stage at any point before the confir
 - `Left Ctrl + B` (`L3 + Y` on a controller) switches the region between a box and a
   [sphere](Regions).
 - `Left Ctrl + N` (`L3 + A`) freezes the current region and starts [another one](Regions).
-- `U` (`L3 + X`) opens the [type filter](Type-Filtering).
+- `L` (`L3 + X`) opens the [type filter](Type-Filtering).
 - A tap of `Left Alt` (`L3 + RB`) on a hovered storage container
   [targets it](Container-Targeting) so refunds and costs go through it.
 

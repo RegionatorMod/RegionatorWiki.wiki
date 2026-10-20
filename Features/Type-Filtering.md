@@ -4,14 +4,14 @@ Leave building types out of the selection, in every mode.
 
 ## How to use it
 
-1. With a region drawn over something, press **Regionator: filter building types** (default `U`).
+1. With a region drawn over something, press **Regionator: filter building types** (default `L`).
 2. A popup lists every building type in the region with a checkbox each. Untick what should be
    left alone.
 3. The [HUD](Regionator-HUD) counts what the filter removed, and the outlines follow.
 4. Confirm the popup to keep the ticks. Cancel or `Escape` puts them back as they were when the
    popup opened.
 
-> [screenshot placeholder: the filter popup over a mixed region]
+<img alt="The filter popup listing every building type in the region with its count" src="https://raw.githubusercontent.com/RegionatorMod/RegionatorWiki/main/images/pages/filter_popup.png" width="600" loading="lazy">
 
 ## Notes
 
