@@ -14,3 +14,6 @@ with no recipe are skipped.
 <img alt="Filling the inputs of a row of machines" src="https://raw.githubusercontent.com/RegionatorMod/RegionatorWiki/main/images/pages/fill_inputs.webp" width="800" loading="lazy">
 
 The [type filter](Type-Filtering) gains an **Items to fill** list: unticked items are not filled.
+
+With **No item cost** on, every input is filled to the top for free; see
+[Creative Options](Creative-Options).

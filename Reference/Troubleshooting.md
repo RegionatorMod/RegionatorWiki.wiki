@@ -15,6 +15,23 @@
   finish, then confirm again. See [Multiplayer](Multiplayer).
 - **A Move left the originals standing**: a safety rule kept them; see [Move](Move). The log
   names the reason.
+- **"Not placed. The hologram must be on screen"**: a Move or Copy is only placed where you
+  can see its hologram. Aim at the ground or a building, or bring a locked hologram back into
+  view, then click again.
+- **"Not placed. Turn off Smart!'s Blueprint Placement Safety Limit"**: in multiplayer,
+  Smart!'s limit refused a Move or Copy of over 2000 buildings. Turn the limit off in Smart!'s
+  menu, or restart the game, which turns it off again.
+- **"Not placed. Update Smart! to place big blueprints"**: in multiplayer, your version of
+  Smart! refuses Moves and Copies of over 2000 buildings and cannot turn that off. Update
+  Smart!.
+- **"Your swatches for this world are still loading."**: in multiplayer, the host has not sent
+  the world yet. Try again in a moment.
+- **The Regionator tab is missing from the customizer**: check **Mods > Regionator > Custom
+  swatches > Enable custom swatches**. In multiplayer the host must have it on too.
+- **The Fill upload slots from refunds checkbox is missing**: check **Mods > Regionator >
+  Dismantle > Enable Dimensional Slot Fill**.
+- **A large Move, Copy or dismantle misbehaves**: turn off the speedup behind it; see
+  [Console Commands](Console-Commands).
 
 ## Vanilla bugs Regionator works around
 

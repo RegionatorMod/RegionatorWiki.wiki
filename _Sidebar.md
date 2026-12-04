@@ -19,6 +19,8 @@
   - [Fill Inputs](Fill-Inputs)
   - [Clear Items](Clear-Items)
 - [Container Targeting](Container-Targeting)
+- [Upload Slot Fill](Upload-Slot-Fill)
+- [Custom Swatches](Custom-Swatches)
 - [Type Filtering](Type-Filtering)
 - [Snap to Origin](Snap-To-Origin)
 - [Auto Pillars](Auto-Pillars)
@@ -27,6 +29,7 @@
 
 - [Blueprints and Cost](Blueprints-And-Cost)
 - [Options Reference](Options-Reference)
+- [Creative Options](Creative-Options)
 - [Limits and Known Issues](Limits-And-Known-Issues)
 - [Multiplayer](Multiplayer)
 - [Troubleshooting](Troubleshooting)

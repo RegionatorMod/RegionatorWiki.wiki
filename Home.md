@@ -3,8 +3,9 @@
 Increase your efficiency with Regionator! Draw a box or sphere around any build to
 dismantle, move, copy, replace types, save a blueprint, clear items, or fill inputs, all at once.
 
-Regionator is a bulk-editing tool, not a creative mode. Costs are paid, refunds follow the game's
-own rules, and everything it builds is a normal building the vanilla game can load without the mod.
+Regionator is a bulk-editing tool. Costs are paid, refunds follow the game's own rules, and
+everything it builds is a normal building the vanilla game can load without the mod. For free
+building, turn on its [Creative Options](Creative-Options).
 
 <img alt="A box region drawn over a factory row, with the Regionator HUD showing what it holds" src="https://raw.githubusercontent.com/RegionatorMod/RegionatorWiki/main/images/pages/hero.png" width="800" loading="lazy">
 
@@ -21,6 +22,10 @@ own rules, and everything it builds is a normal building the vanilla game can lo
 - [Regions](Regions): boxes and spheres, several per selection, shaped with the game's own controls.
 - [Container Targeting](Container-Targeting): pay for big builds from storage containers, and send
   refunds to them.
+- [Upload Slot Fill](Upload-Slot-Fill): send dismantle refunds straight to your Dimensional Depot
+  upload slots.
+- [Custom Swatches](Custom-Swatches): save up to 10,000 of your own colors, with a Metal finish
+  in the swatch's own colors, and share them as a code.
 - [Type Filtering](Type-Filtering): leave building types out of the selection.
 - [Snap to Origin](Snap-To-Origin): place a Move or Copy a known distance from where it stands.
 - [Auto Pillars](Auto-Pillars): marked pillars of a blueprint reach down to the ground wherever
@@ -47,7 +52,8 @@ own rules, and everything it builds is a normal building the vanilla game can lo
 
 - [Blueprints and Cost](Blueprints-And-Cost): what a blueprint carries and what it costs.
 - [Options Reference](Options-Reference): every Mods menu option.
+- [Creative Options](Creative-Options): No build cost and No item cost.
 - [Limits and Known Issues](Limits-And-Known-Issues)
 - [Multiplayer](Multiplayer)
 - [Troubleshooting](Troubleshooting)
-- [Console Commands](Console-Commands): optional switches and log detail.
+- [Console Commands](Console-Commands): optional switches, performance settings and log detail.

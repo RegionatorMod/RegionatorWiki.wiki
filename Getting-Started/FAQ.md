@@ -1,14 +1,17 @@
 # FAQ
 
 **Is this a cheat mod?**
-No. Dismantles refund what the game refunds, a Copy costs the full build cost, and a Move is free
-only because the originals are taken in exchange. The one convenience is that Save Blueprint does
-not need the Blueprint Designer. With the game's No Build Cost on, Regionator follows the game's
-rule.
+Not unless you want it to be. Dismantles refund what the game refunds, a Copy costs the full build
+cost, and a Move is free only because the originals are taken in exchange. The one convenience is
+that Save Blueprint does not need the Blueprint Designer. For free building, turn on the
+[Creative Options](Creative-Options); achievements stay on. With the game's No Build Cost on,
+Regionator follows the game's rule.
 
 **Can I remove the mod safely?**
-Yes. Everything it builds is a normal building, and its blueprints are normal blueprint files. If
-your save has not reached the blueprint milestone, see [Save Blueprint](Save-Blueprint) first.
+Yes. Everything it builds is a normal building, and its blueprints are normal blueprint files.
+Buildings painted with [custom swatches](Custom-Swatches) keep their colors, and Metal ones switch
+to the default finish. If your save has not reached the blueprint milestone, see
+[Save Blueprint](Save-Blueprint) first.
 
 **Why did my Move leave some buildings behind?**
 A belt or power line with one end outside the selection stays, and an original whose copy cannot
@@ -26,14 +29,20 @@ Regionator has direct support for several mods, many of which we recommend you a
 | Mod | Supported | Recommended | Notes |
 | :-- | :-------: | :---------- | :---- |
 | [Smart!](https://ficsit.app/mod/SmartFoundations) | ✅ Yes | ✅ Yes | Helps with visualizing Regionator selection and current rotation mode. |
-| [Infinite Nudge](https://ficsit.app/mod/InfiniteNudge) | ✅ Yes | ✅ Yes | Helps with fine adjustments to Regionator selection,<br>and nudging holograms to precise locations. |
+| [Infinite Nudge](https://ficsit.app/mod/InfiniteNudge) | ✅ Yes | ✅ Yes | Helps with fine adjustments to Regionator selection,<br>and nudging holograms to precise locations. Scaled buildings keep their<br>scale when moved, copied or saved as a blueprint. |
+| [Snappy Build Menu](https://ficsit.app/mod/SnappyBuildMenu) | ✅ Yes | ✅ Yes | Helps the build menu perform better. Also made by slyfox. |
 | [Lights +](https://ficsit.app/mod/LightsPlus) | ✅ Yes | Optional | |
 | [SnapOn](https://ficsit.app/mod/DirectToSplitter) | ✅ Yes | Optional | |
 | [Universal Swatch Slots](https://ficsit.app/mod/UniversalSwatchSlots) | ✅ Yes | Optional | |
 | [Extra Finishes](https://ficsit.app/mod/ExtraFinishes) | ✅ Yes | Optional | |
+| [Infinite Zoop](https://ficsit.app/mod/InfiniteZoop) | ✅ Yes | Optional | |
+| [No Build Animation](https://ficsit.app/mod/DisableBuildingAnimations) | ✅ Yes | Optional | |
 | [Infinite Dismantle](https://ficsit.app/mod/InfiniteDismantle) | ✅ Yes | ❌ No | Regionator provides a dismantle limit option in the Mods menu,<br>if Infinite Dismantle is installed, the value set by Regionator is preferred. |
 
 A mod not listed has not been checked yet.
+
+**Why is Smart!'s Blueprint Placement Safety Limit off?**
+Regionator turns it off at each launch, so big blueprints can be placed.
 
 **Does it work in multiplayer?**
 Yes, tested on a dedicated server; see [Multiplayer](Multiplayer).
@@ -46,7 +55,12 @@ Into all 26 of the game's languages.
 
 **Where do refunds go?**
 Targeted containers first, then your inventory, then a crate. See
-[Container Targeting](Container-Targeting).
+[Container Targeting](Container-Targeting). With [Upload Slot Fill](Upload-Slot-Fill) on,
+dismantle refunds fill your Dimensional Depot upload slots before all of these.
+
+**Are my custom swatches in every world?**
+No, each world keeps its own. Export them as a code and import them in the other world; see
+[Custom Swatches](Custom-Swatches).
 
 **Can I save while an operation is running?**
 Yes. Items the operation has taken out but not yet handed back (cleared items, refunds, belt items

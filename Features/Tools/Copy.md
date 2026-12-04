@@ -18,5 +18,7 @@ Turns your selection into a hologram you can place as often as you like, at the 
   nudge and place makes evenly spaced rows.
 - **Save each Copy as a blueprint** (Mods menu) keeps each Copy under **Regionator > Copy History**
   in the blueprint menu.
+- Placing the same Copy again brings up the next hologram quickly, even for a large one.
+- Floor holes fit the foundation each copy is placed on.
 - The HUB and the Space Elevator are left out, since they can only be built once.
 - What a copy carries and costs is on [Blueprints and Cost](Blueprints-And-Cost).

@@ -16,3 +16,5 @@ Leave building types out of the selection, in every mode.
 - The filter stays in every mode until you change it or restart the game. While it removes
   something, the HUD shows how many.
 - [Fill Inputs](Fill-Inputs) and [Clear Items](Clear-Items) add a list of items to fill or clear.
+- The rail under a train station or platform has no row of its own and goes with its platform. In
+  [Replace](Replace), where a rail can only be painted, it is listed with the Railways.

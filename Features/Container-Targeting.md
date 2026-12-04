@@ -21,7 +21,8 @@ game's own dismantle tool.
 
 - **Refunds and removed items** ([Dismantle](Dismantle), [Clear Items](Clear-Items),
   [Replace](Replace), [Move](Move)): targets first, then your inventory, then a crate. Never the
-  Dimensional Depot.
+  Dimensional Depot, though with [Upload Slot Fill](Upload-Slot-Fill) on, dismantle refunds fill
+  your upload slots before the targets.
 - **Building costs** ([Copy](Copy), [Replace](Replace), blueprints from the menu): targets first,
   then your inventory and the Dimensional Depot.
 - **[Fill Inputs](Fill-Inputs)**: targets first, then your inventory. The Depot is not used.

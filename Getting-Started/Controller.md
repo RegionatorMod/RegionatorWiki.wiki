@@ -25,3 +25,6 @@ options menu.
 
 The Regionator popups work like the game's own: the left stick moves between fields, `A` chooses
 or opens the on-screen keyboard, and `B` cancels. A hint row at the bottom lists the buttons.
+
+[Custom swatches](Custom-Swatches) and the Dimensional Depot's pin order for
+[Upload Slot Fill](Upload-Slot-Fill) have their own buttons, listed on those pages.

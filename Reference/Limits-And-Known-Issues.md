@@ -15,11 +15,14 @@ All of these are set in the Mods menu. In [multiplayer](Multiplayer) the host's 
   other building pieces, so machines are kept. The HUD's estimate says how many it covers.
 - At most 64 [targeted containers](Container-Targeting).
 - The [Dismantle](Dismantle) refund estimate is skipped above 3000 buildings.
+- At most 10,000 [custom swatches](Custom-Swatches) per player in each world.
 
 ## Known issues
 
 - With thousands of pieces, a [Move](Move), [Copy](Copy) or [Save Blueprint](Save-Blueprint)
-  takes a moment to prepare, and the game may pause briefly as the hologram appears.
+  still takes a moment to prepare, with a progress bar on the HUD.
+- [Upload Slot Fill](Upload-Slot-Fill) can leave a slot waiting in a few cases, listed on its
+  page. Nothing is lost.
 - In multiplayer, buildings far away that your game has not received yet can be missed by a
   selection.
 - Fluid moved by [Replace](Replace) or [Move](Move) only goes where the pipes carry the same fluid

@@ -26,3 +26,6 @@ is deleted.
 
 The [type filter](Type-Filtering) gains an **Items to clear** list. Unticked items stay where they
 are; a belt carrying one keeps all its items.
+
+With **No item cost** on, what is cleared is destroyed instead of handed back, dismantle crates
+included; see [Creative Options](Creative-Options).

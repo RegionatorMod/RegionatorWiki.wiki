@@ -19,6 +19,8 @@ removed.
   a known distance.
 - Belt and pipe ends are reconnected to what the originals were connected to outside the
   selection, so a segment can be moved and put back into its gap.
+- Floor holes fit the foundation they are placed on, in the hologram too. Train stations and
+  platforms keep their track.
 
 ## The edges of the selection
 

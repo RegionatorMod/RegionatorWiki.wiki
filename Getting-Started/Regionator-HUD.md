@@ -16,7 +16,13 @@ The HUD is the mod's on-screen readout. It shows what the tool is doing right no
 ## During an operation
 
 While a dismantle is held, or a Move or Copy is placed, the HUD shows the cost or refund and
-where it goes. Long operations show a progress bar.
+where it goes. Long operations show a progress bar. Once you confirm a Move or Copy, the region
+is cleared away and the HUD shows "Writing blueprint" until the hologram comes up.
+
+One panel shows at a time, titled with the mode's name, and it keeps the same width. Under the
+title, a line says what the operation is doing and another gives its count or result. When a
+[dismantle](Dismantle) finishes, buildings the game left standing are counted apart from the ones
+removed.
 
 Position and size are set under **Mods > Regionator > HUD**; see the
 [Options Reference](Options-Reference).

@@ -25,7 +25,8 @@ second corner, then to the first.
 
 `Left Ctrl + B` (`L3 + Y` on a controller) switches between box and sphere. For a sphere, the first
 anchor is the center and the second sets the radius. While locked, the nudge targets are **Move
-Center** and **Adjust Radius**.
+Center** and **Adjust Radius**. The mouse wheel raises and lowers the sphere on **Move Center**,
+and grows and shrinks it on **Adjust Radius**.
 
 <img alt="Switching to a sphere region and growing it over a group of buildings" src="https://raw.githubusercontent.com/RegionatorMod/RegionatorWiki/main/images/pages/sphere.webp" width="800" loading="lazy">
 

@@ -12,7 +12,9 @@ Connections, contents and positions are kept.
    out when you cannot afford it.
 3. Confirm the popup.
 
-The color palette has a search box. Click its heading to fold it away.
+The color palette has a search box. Click its heading to fold it away. **Custom** paints with the
+color set in the game's customizer. Your [custom swatches](Custom-Swatches) follow it, and the
+**+** after them opens your swatches to make, edit or pick one.
 
 <img alt="The Replace popup with the building rows, a recipe list and the color palette" src="https://raw.githubusercontent.com/RegionatorMod/RegionatorWiki/main/images/pages/replace_popup.png" width="600" loading="lazy">
 
@@ -34,9 +36,10 @@ A machine row can set a new **recipe**. The machine is emptied and items the new
 are handed back; fluid it cannot use is lost, as when you change the recipe by hand.
 
 Machines with a clock speed get a **Clock speed** section: type a percentage, drag the slider, or
-type the output per minute. **Reset** puts the row back to its current clock speed. Machines of
-one type at different clock speeds get separate rows. Above 100%, missing power shards are part of
-the cost, and shards no longer needed are handed back.
+type the output per minute. The slider stops at 50, 100, 150, 200 and 250%. **Reset** puts the
+row back to its current clock speed. Machines of one type at different clock speeds get separate
+rows. Above 100%, missing power shards are part of the cost, and shards no longer needed are
+handed back.
 
 ## Signs
 
@@ -62,7 +65,10 @@ Each replacement costs the new building, less the refund of the old one, scaled 
 belts, pipes and beams. Recipe and sign changes are free. Costs are paid from [targeted
 containers](Container-Targeting), then your inventory, then the Dimensional Depot. Refunds go to
 your targeted containers, then your inventory, then a crate at your feet, never to the Depot.
-Under the game's No Build Cost, replacements are free and give nothing back.
+Under the game's No Build Cost, or Regionator's **No build cost**, replacements are free and give
+nothing back. Under **No item cost**, power shards for a higher clock speed are free, and shards
+taken out are destroyed, as are machine and belt items that have nowhere to go. See [Creative
+Options](Creative-Options).
 
 ## Left alone
 
